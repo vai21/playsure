@@ -19,7 +19,7 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
 		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
-		<link rel="shortcut icon" type="image/png" href="https://playsure.co/wp-content/uploads/2018/09/cropped-playsure-1-32x32.jpg"/>
+		<!-- <link rel="shortcut icon" type="image/png" href="https://playsure.co/wp-content/uploads/2018/09/cropped-playsure-1-32x32.jpg"/> -->
 	</head>
 	<body>
 		<!-- Wrapper -->
@@ -31,7 +31,9 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 
 							<!-- Logo -->
 								<a href="/" class="logo">
-									<span class="symbol"><img src="https://playsure.co/wp-content/uploads/2018/09/cropped-playsure-1-32x32.jpg" alt="" /></span><span class="title">Playsure</span>
+									<!-- <span class="symbol"><img src="https://playsure.co/wp-content/uploads/2018/09/cropped-playsure-1-32x32.jpg" alt="" /></span> -->
+									<span class="symbol">CO.</span>
+									<span class="title">Playsure</span>
 								</a>
 
 							<!-- Nav -->
@@ -49,7 +51,7 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 						<h2>Menu</h2>
 						<ul>
 							<li><a href="/">Home</a></li>
-							<li><a href="/portofolio/">Portofolio</a></li>
+							<!-- <li><a href="/portofolio/">Portofolio</a></li> -->
 						</ul>
 					</nav>
 
@@ -95,7 +97,7 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 										</div>
 									</a>
 								</article>
-								<article class="style5">
+								<article class="style4">
 									<span class="image">
 										<img src="assets/images/aman.png" alt="" />
 									</span>
@@ -103,6 +105,17 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 										<h2>Aman</h2>
 										<div class="content">
 											<p>Aplikasi pemanggil nomor darurat.</p>
+										</div>
+									</a>
+								</article>
+								<article class="style5">
+									<span class="image">
+										<img src="assets/images/ptkmh.png" alt="" />
+									</span>
+									<a href="http://ptkmh.com">
+										<h2>PT. Kerinci Merangin Hidro</h2>
+										<div class="content">
+											<p>Website perusahaan PT. Kerinci Merangin Hidro.</p>
 										</div>
 									</a>
 								</article>
