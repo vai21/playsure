@@ -60,8 +60,8 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 						<div class="inner">
 							<header>
 								<h1>Membuat Website & Aplikasi mobile sesuai keinginan anda</h1>
-								<p>Kami adalah penyedia jasa pembuatan aplikasi website atau aplikasi mobile android dan iOS, berpengalaman dalam membuat berbagai macam projek. Berikut projek yang masih berjalan: Bukaka Mega Investama, POST, Getpark, Up In Smoke. Konsultasikan
-								pembuatan website dan aplikasi mobile anda kepada kami <a href="#footer">disini</a>.</p>
+								<p>Kami adalah penyedia jasa pembuatan aplikasi website atau aplikasi mobile android dan iOS, berpengalaman dalam membuat berbagai macam projek.
+								<br>Konsultasikan pembuatan website dan aplikasi mobile anda kepada kami <a href="#footer">disini</a>.</p>
 							</header>
 							<section class="tiles">
 								<article class="style1">
