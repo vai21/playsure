@@ -1,9 +1,3 @@
-<?php
-if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
-	$url = "https://". $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];
-	header("Location: $url");
-}
-?>
 <!DOCTYPE HTML>
 <!--
 	Phantom by HTML5 UP
@@ -32,7 +26,7 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 							<!-- Logo -->
 								<a href="/" class="logo">
 									<!-- <span class="symbol"><img src="https://playsure.co/wp-content/uploads/2018/09/cropped-playsure-1-32x32.jpg" alt="" /></span> -->
-									<span class="symbol">CO.</span>
+									<!-- <span class="symbol"></span> -->
 									<span class="title">Playsure</span>
 								</a>
 
@@ -59,8 +53,8 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 					<div id="main">
 						<div class="inner">
 							<header>
-								<h1>Membuat Website & Aplikasi mobile sesuai keinginan anda</h1>
-								<p>Kami adalah penyedia jasa pembuatan aplikasi website atau aplikasi mobile android dan iOS, berpengalaman dalam membuat berbagai macam projek.
+								<h1>Membuat Aplikasi Website & Aplikasi Mobile sesuai keinginan anda...</h1>
+								<p>Kami adalah penyedia jasa pembuatan aplikasi website atau aplikasi mobile android dan iOS, berpengalaman dalam membuat berbagai macam jenis projek.
 								<br>Konsultasikan pembuatan website dan aplikasi mobile anda kepada kami <a href="#footer">disini</a>.</p>
 							</header>
 							<section class="tiles">
@@ -129,13 +123,13 @@ if (!isset($_SERVER['HTTPS']) || $_SERVER['HTTPS'] != "on") {
 							<section>
 								<h2>Follow</h2>
 								<ul class="icons">
-									<li><a href="http://github.com/vai21" class="icon style2 fa-github"><span class="label">GitHub</span></a></li>
-									<li><a href="mailto:faisal@playsure.co" class="icon style2 fa-envelope-o"><span class="label">Faisal Email</span></a></li>
-									<li><a href="mailto:aldo@playsure.co" class="icon style2 fa-envelope-o"><span class="label">Aldo Email</span></a></li>
+									<!-- <li><a href="http://github.com/vai21" class="icon style2 fa-github"><span class="label">GitHub</span></a></li> -->
+									<li><a href="mailto:faisalrasid@gmail.com" class="icon style2 fa-envelope-o"><span class="label">Faisal Email</span></a></li>
+									<li><a href="mailto:aldolazuardi@gmail.com" class="icon style2 fa-envelope-o"><span class="label">Aldo Email</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
-								<li>&copy; Playsure.co. All rights reserved</li><li>Design: <a href="/">playsure.co & html5up</a></li>
+								<li>&copy; Playsure.xyz - All rights reserved</li><li>Design: <a href="/">playsure.xyz & html5up</a></li>
 							</ul>
 						</div>
 					</footer>
