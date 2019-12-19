@@ -53,9 +53,9 @@
 					<div id="main">
 						<div class="inner">
 							<header>
-								<h1>Membuat Aplikasi Website & Aplikasi Mobile sesuai keinginan anda...</h1>
-								<p>Kami adalah penyedia jasa pembuatan aplikasi website atau aplikasi mobile android dan iOS, berpengalaman dalam membuat berbagai macam jenis projek.
-								<br>Konsultasikan pembuatan website dan aplikasi mobile anda kepada kami <a href="#footer">disini</a>.</p>
+								<h1>Creating Website and Mobile Application as you needed</h1>
+								<p>We are team that creating website application and mobile application Android and iOS, experienced in many startup projects.
+								<br>Consulting with us for creating your website or mobile application <a href="#footer">here</a>.</p>
 							</header>
 							<section class="tiles">
 								<article class="style1">
@@ -65,7 +65,7 @@
 									<a href="http://primaadjusterindo.com">
 										<h2>Prima Adjusterindo</h2>
 										<div class="content">
-											<p>Konsultan asuransi di Jakarta.</p>
+											<p>Insurance Consultant in Jakarta.</p>
 										</div>
 									</a>
 								</article>
@@ -76,7 +76,7 @@
 									<a href="http://bukakamegainvestama.com">
 										<h2>Bukaka Mega Investama</h2>
 										<div class="content">
-											<p>Website Company Profile Bukaka Mega Investama.</p>
+											<p>Company Profile Website of Bukaka Mega Investama.</p>
 										</div>
 									</a>
 								</article>
@@ -87,7 +87,7 @@
 									<a href="http://upinsmokeindo.com">
 										<h2>Up In Smoke</h2>
 										<div class="content">
-											<p>Website restoran Up In Smoke Jakarta.</p>
+											<p>Up In Smoke Jakarta Restaurant Website.</p>
 										</div>
 									</a>
 								</article>
@@ -98,7 +98,7 @@
 									<a href="https://itunes.apple.com/us/app/aman/id1059647262?mt=8">
 										<h2>Aman</h2>
 										<div class="content">
-											<p>Aplikasi pemanggil nomor darurat.</p>
+											<p>Emergency application.</p>
 										</div>
 									</a>
 								</article>
@@ -109,7 +109,7 @@
 									<a href="http://ptkmh.com">
 										<h2>PT. Kerinci Merangin Hidro</h2>
 										<div class="content">
-											<p>Website perusahaan PT. Kerinci Merangin Hidro.</p>
+											<p>Company Profile Website of PT. Kerinci Merangin Hidro.</p>
 										</div>
 									</a>
 								</article>
